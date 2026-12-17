@@ -1,0 +1,11 @@
+A/B TEST RESULTS
+H0: conversion rate of ad group = PSA group | H1: they differ (alpha = 0.05)
+
+Ad group conversion   : 2.70%  (n=95,962)
+PSA group conversion  : 1.81%  (n=4,038)
+Relative lift         : +49.5%
+95% CI (difference)   : [0.47%, 1.32%]
+Chi-square            : chi2=11.62, p=0.0006512  -> SIGNIFICANT - reject H0
+Welch t-test (ads/user): t=1.17, p=0.2402
+
+RECOMMENDATION: Scale the ad campaign - it converts significantly better than PSA.
